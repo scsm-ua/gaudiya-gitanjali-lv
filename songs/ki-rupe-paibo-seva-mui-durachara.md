@@ -1,7 +1,6 @@
 ---
 page: 145
 first_line: ki-rūpe pāibo sevā mui durāchāra
-author: Šrīla Narottams Dāsa Thākurs
 ---
 
 # Ki-rūpe pāibo sevā
