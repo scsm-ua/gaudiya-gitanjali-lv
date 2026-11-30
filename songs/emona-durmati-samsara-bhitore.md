@@ -1,7 +1,6 @@
 ---
 page: 154
 first_line: emona durmati, saṁsāra bhitore
-author: Śrīla Bhakti Vinod Ṭhākur
 ---
 
 # Dainyātmikā
