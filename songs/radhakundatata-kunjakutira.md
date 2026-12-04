@@ -1,7 +1,6 @@
 ---
 page: 199
 first_line: rādhākuṇḍataṭa-kuñjakuṭīra
-author: Šrīla Bhaktivinoda Thākurs
 ---
 
 # Rādhā-kuṇḍataṭa-kuñja-kuṭīra

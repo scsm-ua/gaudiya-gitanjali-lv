@@ -1,7 +1,6 @@
 ---
 page: 148
 first_line: e ghora saṁsāre, poḍiyā mānava
-author: Kālidās
 ---
 
 # E ghora saṁsāre
