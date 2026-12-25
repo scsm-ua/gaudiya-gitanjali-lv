@@ -1,6 +1,7 @@
 ---
 page: 34
 first_line: jaya jaya girirājer ārotiko śobhā
+lastmod: 2026-08-04
 ---
 
 # Śrī Śrī Girirāj-Govardhan Ārati

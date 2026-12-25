@@ -1,6 +1,7 @@
 ---
 page: 50
 first_line: śrī-kṛṣṇa-chaitanya prabhu jīve dayā kori’
+lastmod: 2025-02-06
 ---
 
 # Śaraṇāgati - labvēlīgs aicinājums

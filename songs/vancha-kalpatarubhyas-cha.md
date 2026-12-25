@@ -2,6 +2,7 @@
 page: 19
 author: Šrīla Rūpa Gosvāmī
 first_line: vāñchā-kalpatarubhyas’ cha
+lastmod: 2025-07-14
 ---
 
 # Vāñchā-kalpatarubhyas’ cha

@@ -1,6 +1,7 @@
 ---
 page: 134
 first_line: ṭhākura-vaiṣṇava-pada, avanīra
+lastmod: 2026-01-30
 ---
 
 # Ṭhākura-vaiṣṇava-pada

@@ -1,6 +1,7 @@
 ---
 page: 101
 first_line: śrī-sanātanānu-rūpa-jīva-sampradāyakaṁ
+lastmod: 2026-08-04
 ---
 
 # Śrī Śrī

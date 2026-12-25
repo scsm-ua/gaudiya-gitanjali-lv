@@ -1,6 +1,7 @@
 ---
 page: 85
 first_line: sūtra-vṛtti-ṭippanīṣṭa-sūkṣma-vāchanādbhutaṁ
+lastmod: 2025-06-02
 ---
 
 # Śrī Śrī

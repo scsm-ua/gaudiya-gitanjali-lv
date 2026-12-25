@@ -1,6 +1,7 @@
 ---
 page: 185
 first_line: tuhu̐ dayā-sāgara tārayite prāṇī
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 2

@@ -1,6 +1,7 @@
 ---
 page: 145
 first_line: ki-rūpe pāibo sevā mui durāchāra
+lastmod: 2026-03-08
 ---
 
 # Ki-rūpe pāibo sevā

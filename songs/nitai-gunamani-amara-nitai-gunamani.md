@@ -1,6 +1,7 @@
 ---
 page: 113
 first_line: nitāi guṇamaṇi āmāra nitāi guṇamaṇi
+lastmod: 2025-06-30
 ---
 
 # Nitāi guṇamaṇi āmāra

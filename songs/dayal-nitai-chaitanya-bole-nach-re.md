@@ -1,6 +1,7 @@
 ---
 page: 116
 first_line: ‘dayāl nitāi chaitanya’ bo’le nāch re
+lastmod: 2025-06-30
 ---
 
 # Dayāl Nitāi Chaitanya

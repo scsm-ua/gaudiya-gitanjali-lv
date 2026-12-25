@@ -1,6 +1,7 @@
 ---
 page: 141
 first_line: kṛṣṇotkīrtana-gāna-nartana-parau
+lastmod: 2026-02-07
 ---
 
 # Śrī Śrī Ṣaḍ-Gosvāmy-aṣṭakam

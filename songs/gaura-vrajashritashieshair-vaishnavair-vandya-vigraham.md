@@ -1,6 +1,7 @@
 ---
 page: 18
 first_line: gaura-vrajāśritāśeṣair vaiṣṇavair vandya-vigraham
+lastmod: 2025-02-06
 ---
 
 # Šrīla Džagannātha Dāsa Bābadžī Mahārādža

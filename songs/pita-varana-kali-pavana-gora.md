@@ -2,6 +2,7 @@
 page: 184
 first_line: pīta-varaṇa kali-pāvana gorā
 author: Šrīla Bhaktivinoda Thākurs
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 1

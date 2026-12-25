@@ -2,6 +2,7 @@
 page: 11
 author: Šrīla Krišnadāsa Kavirādžs Gosvāmī
 first_line: vande ’haṁ śrī-guroḥ śrī-yuta-pada-kamalaṁ
+lastmod: 2026-08-04
 ---
 
 # Vandana

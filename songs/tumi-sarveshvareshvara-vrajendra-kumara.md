@@ -1,6 +1,7 @@
 ---
 page: 162
 first_line: tumi sarveśvareśvara, vrajendra-kumāra!
+lastmod: 2026-03-07
 ---
 
 # Tumi sarveśvareśvara

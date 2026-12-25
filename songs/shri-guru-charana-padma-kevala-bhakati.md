@@ -1,6 +1,7 @@
 ---
 page: 80
 first_line: śrī guru charaṇa-padma, kevala-bhakati
+lastmod: 2025-07-14
 ---
 
 # Śrī Guru-vaiṣṇava

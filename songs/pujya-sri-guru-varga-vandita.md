@@ -2,6 +2,7 @@
 page: 12
 author: Šrīla Bhakti Sundar Govinda Dēv-Gosvāmī Mahārādža
 first_line: pūjya śrī-guru-varga-vandita
+lastmod: 2025-02-06
 ---
 
 # Šrīla Bhakti Nirmal Āčārja Mahārādža

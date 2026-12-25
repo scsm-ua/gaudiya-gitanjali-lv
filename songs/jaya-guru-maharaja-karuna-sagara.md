@@ -1,6 +1,7 @@
 ---
 page: 36
 first_line: jaya guru mahārāja karuṇā-sāgara
+lastmod: 2026-08-04
 ---
 
 # Śrī Śrī Nitāi-Chaitanya-Ārati

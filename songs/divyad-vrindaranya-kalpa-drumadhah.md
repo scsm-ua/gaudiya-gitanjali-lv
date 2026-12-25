@@ -2,6 +2,7 @@
 page: 20
 author: Šrīla Rūpa Gosvāmī
 first_line: dīvyad-vṛndāraṇya-kalpa-drumādhaḥ
+lastmod: 2025-02-06
 ---
 
 # Šrī-Šrī-Guru-Gauranga-Gandharva-Govindasundardži

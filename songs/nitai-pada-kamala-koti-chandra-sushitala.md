@@ -1,6 +1,7 @@
 ---
 page: 111
 first_line: nitāi-pada-kamala, koṭī-chandra-suśītala
+lastmod: 2025-05-27
 ---
 
 # Manaḥ-Śikṣā

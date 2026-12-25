@@ -2,6 +2,7 @@
 page: 158
 no-author: 1
 first_line: hari he dayāla mora jaya rādhā-nātha
+lastmod: 2026-04-26
 ---
 
 # Dainya O Prapatti

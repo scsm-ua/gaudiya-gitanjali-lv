@@ -2,6 +2,7 @@
 page: 24
 author: Šrīla Bhakti Rakšak Šrīdhārs Dēv-Gosvāmī Mahārādža
 first_line: hare kṛṣṇa hare kṛṣṇa kṛṣṇa kṛṣṇa hare hare
+lastmod: 2026-08-04
 ---
 
 # Harē Krišna mahā-mantra

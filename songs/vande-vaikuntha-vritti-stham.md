@@ -2,6 +2,7 @@
 page: 11/1
 author: Šrīla Bhakti Sudhir Gosvāmī Mahārādža
 first_line: vande vaikuṇṭha-vṛtti-stham
+lastmod: 2025-02-06
 ---
 
 # Šrīla Bhakti Bimal Avadhūts Mahārādža

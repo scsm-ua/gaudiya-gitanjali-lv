@@ -1,6 +1,7 @@
 ---
 page: 203
 first_line: (jaya) rādhā-mādhava (jaya) kuñja-bihārī
+lastmod: 2026-09-01
 ---
 
 # Jaya Rādhā-Mādhava

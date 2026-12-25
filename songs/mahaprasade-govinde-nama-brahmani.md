@@ -2,6 +2,7 @@
 page: 62
 no-author: 1
 first_line: mahāprasāde govinde nāma brahmaṇi
+lastmod: 2025-02-06
 ---
 
 # Mahāprasāda

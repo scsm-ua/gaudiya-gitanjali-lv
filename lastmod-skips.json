@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "commits": {
+    "0c14358029c3373dba35001c0c9bd68125e80ae6": {
+      "date": "2026-01-02",
+      "subject": "Using songbook parsing lib (#24)",
+      "files": [
+        "songs/shri-guru-charana-padma-kevala-bhakati.md"
+      ]
+    },
+    "10de87f60d0fc15b7ceaa6cc0be23f21fc210108": {
+      "date": "2025-03-10",
+      "subject": "Fix whitespaces (#10)",
+      "files": [
+        "songs/gurudeva.md",
+        "songs/sri-gaura-arati.md",
+        "songs/sri-tulasi-parikrama-giti.md"
+      ]
+    },
+    "1cd0ac816993721b49cac7ef8c08ff3476c46f28": {
+      "date": "2026-02-24",
+      "subject": "Update sri-gaura-arati.md (#26)",
+      "files": [
+        "songs/jaya-jaya-gaurachander-arotiko-shobha.md"
+      ]
+    },
+    "2223ab5686fb3179c77b37bbd1b486761fed8b87": {
+      "date": "2025-03-03",
+      "subject": "Update sri-gaura-arati.md",
+      "files": [
+        "songs/sri-gaura-arati.md"
+      ]
+    },
+    "308fc222b69d8f536c5e4735b974e0f57ddd9b45": {
+      "date": "2025-03-10",
+      "subject": "replace tabs with spaces",
+      "files": [
+        "songs/gurudeva.md",
+        "songs/sri-gaura-arati.md",
+        "songs/sri-tulasi-parikrama-giti.md"
+      ]
+    },
+    "87e08828350e47926f587a884e2756ed957b27ba": {
+      "date": "2025-03-10",
+      "subject": "Update sri-gaura-arati.md",
+      "files": [
+        "songs/sri-gaura-arati.md"
+      ]
+    },
+    "ba7c28da87425312d784df601a60c83c176fb89e": {
+      "date": "2026-11-01",
+      "subject": "Refactor schema (#35)",
+      "files": [
+        "songs/he-deva-bhavantam-vande.md",
+        "songs/mayura-mukuta-pitambara-dhari.md",
+        "songs/radha-madhava-kunja-bihari.md",
+        "songs/radhe-jaya-jaya-madhava-dayite.md",
+        "songs/shri-guru-charana-padma-kevala-bhakati.md"
+      ]
+    },
+    "ec8cf4eb99350e6d3d3624431de3c98252ceab96": {
+      "date": "2025-03-11",
+      "subject": "fix whitespaces and translator",
+      "files": [
+        "songs/sri-gaura-arati.md"
+      ]
+    },
+    "f866e4ed05581c8f27ffafe0e3730769245744d3": {
+      "date": "2025-02-06",
+      "subject": "fix whitespace",
+      "files": [
+        "songs/thakura-vaishnava-gana-kori-ei-nivedana.md"
+      ]
+    }
+  }
+}

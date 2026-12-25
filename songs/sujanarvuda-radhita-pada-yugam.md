@@ -1,6 +1,7 @@
 ---
 page: 78
 first_line: sujanārvuda-rādhita-pāda-yugaṁ
+lastmod: 2026-07-25
 ---
 
 # Śrī Śrī Prabhupāda-padma

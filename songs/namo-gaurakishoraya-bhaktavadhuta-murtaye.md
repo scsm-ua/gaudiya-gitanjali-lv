@@ -1,6 +1,7 @@
 ---
 page: 16
 first_line: namo gaurakiśorāya bhaktāvadhūta mūrtaye
+lastmod: 2025-07-14
 ---
 
 # Šrīla Gaura Kišora Dāsa Bābadžī Mahārādža

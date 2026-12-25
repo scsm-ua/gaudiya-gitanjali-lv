@@ -2,6 +2,7 @@
 page: 188
 first_line: aparādha-phole mama
 author: Šrīla Bhaktivinoda Thākurs
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 6

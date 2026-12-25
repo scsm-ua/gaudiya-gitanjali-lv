@@ -1,6 +1,7 @@
 ---
 page: 64
 first_line: (kiba) jaya jaya gaurāchā̐der ārotiko śobhā
+lastmod: 2025-03-03
 ---
 
 # Śrī Gaura-ārati

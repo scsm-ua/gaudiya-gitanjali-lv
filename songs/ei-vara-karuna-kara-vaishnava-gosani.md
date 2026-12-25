@@ -1,6 +1,7 @@
 ---
 page: 136
 first_line: ei-vāra karuṇā kara vaiṣṇava gosāñi
+lastmod: 2026-02-07
 ---
 
 # Vaiṣṇava Vijñāpti

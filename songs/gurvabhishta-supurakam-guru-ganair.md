@@ -2,6 +2,7 @@
 page: 13
 author: Šrīla Bhakti Rakšak Šrīdhārs Dēv-Gosvāmī Mahārādža
 first_line: gurvābhīṣṭa-supūrakaṁ guru-gaṇair
+lastmod: 2025-02-06
 ---
 
 # Šrīla Bhakti Sundar Govinda Dēv-Gosvāmī Mahārādža
