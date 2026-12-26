@@ -1,6 +1,7 @@
 ---
 page: 32
 first_line: jaya jaya girirājer ārati viśāla
+lastmod: 2025-07-14
 ---
 
 # Gupta Govardhana Āratī

@@ -1,6 +1,7 @@
 ---
 page: 122
 first_line: gāy gorā madhur svare
+lastmod: 2025-06-30
 ---
 
 # Śrī Nāma

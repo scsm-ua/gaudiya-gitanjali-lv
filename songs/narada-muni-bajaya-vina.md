@@ -1,6 +1,7 @@
 ---
 page: 140
 first_line: nārada muni, bājāya vīṇā
+lastmod: 2026-02-07
 ---
 
 # Śrī Nāmāṣṭakam 8

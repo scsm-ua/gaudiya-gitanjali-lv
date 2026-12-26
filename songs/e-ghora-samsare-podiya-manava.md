@@ -1,6 +1,7 @@
 ---
 page: 148
 first_line: e ghora saṁsāre, poḍiyā mānava
+lastmod: 2026-03-07
 ---
 
 # E ghora saṁsāre

@@ -2,6 +2,7 @@
 page: 21
 author: Šrīla Bhaktivinoda Thākurs
 first_line: sakala vaiṣṇava-pade mora namaskāra
+lastmod: 2025-02-06
 ---
 
 # Lūgšana Vaišnaviem

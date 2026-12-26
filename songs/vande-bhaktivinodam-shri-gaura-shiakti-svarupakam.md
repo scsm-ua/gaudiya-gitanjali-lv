@@ -1,6 +1,7 @@
 ---
 page: 17
 first_line: vande bhaktivinodaṁ śrī-gaura-śakti-svarūpakam
+lastmod: 2026-08-04
 ---
 
 # Šrīla Bhaktivinoda Thākurs

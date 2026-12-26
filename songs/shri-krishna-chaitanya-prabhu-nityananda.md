@@ -2,6 +2,7 @@
 page: 24
 no-author: 1
 first_line: śrī-kṛṣṇa-chaitanya prabhu nityānanda
+lastmod: 2026-08-04
 ---
 
 # Pañcha-tattva mantra

@@ -1,6 +1,7 @@
 ---
 page: 173
 first_line: śrī-rūpa-mañjarī-pada, sei mora sampada
+lastmod: 2026-04-26
 ---
 
 # Śrī-Rūpa-Mañjarī-pada

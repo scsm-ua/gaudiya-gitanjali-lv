@@ -1,6 +1,7 @@
 ---
 page: 202
 first_line: he deva bhavantaṁ vande
+lastmod: 2026-09-01
 ---
 
 # He deva bhavantaṁ vande

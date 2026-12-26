@@ -1,6 +1,7 @@
 ---
 page: 42
 first_line: jaya jaya gurudever ārati ujjvala
+lastmod: 2025-07-14
 ---
 
 # Śrī Guru Ārati

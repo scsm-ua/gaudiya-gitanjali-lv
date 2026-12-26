@@ -1,6 +1,7 @@
 ---
 page: 192
 first_line: yoga-pīṭhopari-sthita, aṣṭa-sakhī-subeṣṭita
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 8b

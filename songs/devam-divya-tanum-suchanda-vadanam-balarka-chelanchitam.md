@@ -1,6 +1,7 @@
 ---
 page: 14
 first_line: devaṁ divya-tanuṁ suchanda-vadanaṁ-bālārka-chelāñchitaṁ
+lastmod: 2025-02-06
 ---
 
 # Šrīla Bhakti Rakšak Šrīdhārs Dēv-Gosvāmī Mahārādža

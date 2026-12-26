@@ -1,6 +1,7 @@
 ---
 page: 46
 first_line: jaya ‘guru-mahārāja’ jati-rājeśvara
+lastmod: 2026-08-04
 ---
 
 # Śrī Guru Ārati-stuti

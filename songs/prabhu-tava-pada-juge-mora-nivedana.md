@@ -1,6 +1,7 @@
 ---
 page: 186
 first_line: prabhu tava pada-juge mora nivedana
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 4

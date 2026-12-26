@@ -1,6 +1,7 @@
 ---
 page: 147
 first_line: mānasa, deho, geho, jo kichū mora
+lastmod: 2026-03-07
 ---
 
 # Mānasa Deho Geho

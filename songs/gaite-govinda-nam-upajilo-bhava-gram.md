@@ -2,6 +2,7 @@
 page: 190
 first_line: gāite ‘govinda’-nām, upajilo bhāva-grām
 author: Šrīla Bhaktivinoda Thākurs
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 7b

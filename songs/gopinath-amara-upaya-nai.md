@@ -1,6 +1,7 @@
 ---
 page: 171
 first_line: gopīnāth, āmāra upāya nāi
+lastmod: 2026-04-26
 ---
 
 # Nivedana 3. daļa

@@ -1,6 +1,7 @@
 ---
 page: 187
 first_line: anādi karama-phole
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 5

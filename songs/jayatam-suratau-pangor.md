@@ -2,6 +2,7 @@
 page: 19
 author: Šrīla Rūpa Gosvāmī
 first_line: jayatāṁ suratau paṅgor
+lastmod: 2025-02-06
 ---
 
 # Śrī-Śrī-Guru-Gaurāṅga-Rādhā-Madana-Mohanjīu

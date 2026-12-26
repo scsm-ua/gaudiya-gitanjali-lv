@@ -1,6 +1,7 @@
 ---
 page: 154
 first_line: emona durmati, saṁsāra bhitore
+lastmod: 2026-08-04
 ---
 
 # Dainyātmikā

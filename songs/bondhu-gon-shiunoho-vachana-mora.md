@@ -1,6 +1,7 @@
 ---
 page: 191
 first_line: bondhu-goṇ! śunoho vachana mora
+lastmod: 2026-04-26
 ---
 
 # Śrī Śikṣāṣṭakam 8a
